@@ -14,7 +14,6 @@ manager = DB_Manager(DATABASE)
 hideBoard = types.ReplyKeyboardRemove()
 
 cancel_button = "Отмена 🚫"
-
 attributes_of_projects = {
     "Имя проекта": ["Введите новое имя проекта:", "project_name"],
     "Описание": ["Введите новое описание проекта:", "description"],
